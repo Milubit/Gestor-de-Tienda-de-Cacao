@@ -1,0 +1,13 @@
+C:\Users\Ritchier Fernando\Documents\Universidad Mile\1.BASE DE DATOS\TiendaCacao\Gestor_TiendaCacao\bin\Debug\Gestor_TiendaCacao.exe.config
+C:\Users\Ritchier Fernando\Documents\Universidad Mile\1.BASE DE DATOS\TiendaCacao\Gestor_TiendaCacao\bin\Debug\Gestor_TiendaCacao.exe
+C:\Users\Ritchier Fernando\Documents\Universidad Mile\1.BASE DE DATOS\TiendaCacao\Gestor_TiendaCacao\bin\Debug\Gestor_TiendaCacao.pdb
+C:\Users\Ritchier Fernando\Documents\Universidad Mile\1.BASE DE DATOS\TiendaCacao\Gestor_TiendaCacao\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Ritchier Fernando\Documents\Universidad Mile\1.BASE DE DATOS\TiendaCacao\Gestor_TiendaCacao\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Ritchier Fernando\Documents\Universidad Mile\1.BASE DE DATOS\TiendaCacao\Gestor_TiendaCacao\obj\Debug\Gestor_TiendaCacao.csproj.AssemblyReference.cache
+C:\Users\Ritchier Fernando\Documents\Universidad Mile\1.BASE DE DATOS\TiendaCacao\Gestor_TiendaCacao\obj\Debug\Gestor_TiendaCacao.Form1.resources
+C:\Users\Ritchier Fernando\Documents\Universidad Mile\1.BASE DE DATOS\TiendaCacao\Gestor_TiendaCacao\obj\Debug\Gestor_TiendaCacao.Properties.Resources.resources
+C:\Users\Ritchier Fernando\Documents\Universidad Mile\1.BASE DE DATOS\TiendaCacao\Gestor_TiendaCacao\obj\Debug\Gestor_TiendaCacao.csproj.GenerateResource.cache
+C:\Users\Ritchier Fernando\Documents\Universidad Mile\1.BASE DE DATOS\TiendaCacao\Gestor_TiendaCacao\obj\Debug\Gestor_TiendaCacao.csproj.CoreCompileInputs.cache
+C:\Users\Ritchier Fernando\Documents\Universidad Mile\1.BASE DE DATOS\TiendaCacao\Gestor_TiendaCacao\obj\Debug\Gestor_T.0847555B.Up2Date
+C:\Users\Ritchier Fernando\Documents\Universidad Mile\1.BASE DE DATOS\TiendaCacao\Gestor_TiendaCacao\obj\Debug\Gestor_TiendaCacao.exe
+C:\Users\Ritchier Fernando\Documents\Universidad Mile\1.BASE DE DATOS\TiendaCacao\Gestor_TiendaCacao\obj\Debug\Gestor_TiendaCacao.pdb
